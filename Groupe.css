@@ -1,0 +1,234 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    height: 120px;
+    background-image: url(batiment.png);
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    box-shadow: 0 0 15px;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    padding: 10px;
+    padding-top: 50px;
+    text-align: center;
+    box-shadow: 0 0 15px black;
+    clear: both;
+}
+
+h2{
+    text-align: center;
+}
+.logo {
+    display: block;
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 45%;
+    margin-bottom: 20px;
+    float: left;
+}
+
+/*h3{
+    display: none;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    float: right;
+    margin-right: 40px;
+}*/
+/* menu de navigation */
+nav {
+    background-color: #41aa39;
+    padding: 0px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.525);
+    position: sticky;
+    top: 0px;
+    clear: both;
+}
+.navigation {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    position:sticky;
+    top:0px;
+}
+.navigation li {
+    margin: 0 15px;
+    position: relative;
+}
+.navigation li a {
+    display: block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 20px 30px;
+    border-radius: 5px;
+}
+.navigation a:hover {
+    color: rgba(0, 0, 0, 0.662);
+    background-color: #ffffffdd;
+}
+
+.navigation :hover .sub-menu{
+    display: block;
+    background-color: hsl(73, 52%, 65%);
+    
+}
+.sub-menu {
+    display: none;
+    list-style-type: none;
+    position: absolute;
+    border-radius: 10px;
+    vertical-align: text-top;
+    padding: 0;
+    margin-left: -13px;
+    z-index: 1;
+    }
+/*Introduction*/
+.descri{
+    margin-left: 20px;
+    margin-top: 45px;
+    line-height: 30px;
+    text-indent: 50px;
+    word-spacing: 10px;
+    text-align: justify;
+
+}
+
+/*vidéo*/
+.video{
+    margin-top: 50px;
+    margin-left: 30%;
+    box-shadow: 5px 5px 15px#222;
+    border-radius: 10px;
+
+}
+#liste{
+    line-height: 22px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.listeM{
+    background-color: #ffffff;
+    margin-left: 30%;
+    padding-left: 0%;
+    display: inline-block;
+    border: 2px solid rgba(255, 255, 255, 0.592);
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.573);
+    word-spacing: 6px;
+    width: 500px;
+    height: 300px;
+
+}
+/* Sections */
+section {
+    margin: 30px;
+}
+
+/* Tableau */
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin: auto;
+}
+th, td {
+    border: 1px solid #444;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #455768ae;
+    color: white;
+}
+
+
+/* Footer */
+footer {
+    background-color: #2f353c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+
+/*responsive*/
+@media (max-width:750px) {
+    
+/*.logo {
+    display: block;
+    width: 50px;
+    margin-top: 20px;
+    margin-left: 1vh;
+    margin-bottom: 1vh;
+}*/
+header {
+    display: none;
+}
+
+.video{
+    width: 90%;
+    margin-left: 0px;
+}
+/*nav*/
+.navigation {
+    list-style: none;
+    display: inline;
+    text-align: center;
+    width: 100%;
+
+
+}
+nav{
+    height: 460px;
+    font-size: 25px;
+    position: static;
+    background-color: #463c76bb;
+    padding-left: 5vh;  
+}
+nav li{
+
+    padding-top: 45px;
+    border-bottom: 1px solid black;
+    width: 80%;
+    background-color: #9292928b;
+}
+
+.navigation a:hover {
+    color: white;
+    background-color: initial;
+}
+.listeM{
+    margin-left: 0px;
+    padding-left: 0%;
+    width: 100%    ;
+    height: 60vh;
+}
+/*h3{
+    display: inline;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    float: right;
+    margin-right: 40px;
+}*/
+
+.navigation :hover .sub-menu{
+    display: none;
+    background-color: hsl(73, 52%, 65%);
+    
+}
+
+
+}
